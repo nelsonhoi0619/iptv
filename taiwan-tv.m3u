@@ -25,6 +25,8 @@ http://mtayeh.ottb.xyz/live/774710333494/659822672281/59157.m3u8
 http://50.7.233.114:8278/videolandsport/playlist.m3u8
 #EXTINF:-1 tvg-id="456645" group-title="台灣電視台",台視新聞
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
+#EXTINF:-1 tvg-id="456645" tvg-logo="https://i.imgur.com/AfkK0gv.png" group-title="台灣電視台",台視新聞（備份）
+https://live.wcetv.com/hls/master-ttvnews.m3u8
 #EXTINF:-1 tvg-id="456565" group-title="台灣電視台",緯來電影台
 http://50.7.233.114:8278/videolandmovie/playlist.m3u8
 #EXTINF:-1 tvg-id="457301" group-title="台灣電視台",緯來精彩台
